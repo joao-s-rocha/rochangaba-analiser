@@ -1,0 +1,20 @@
+# Copie para config/watchlists.yml e ajuste sua carteira/universo de analise.
+br_equities:
+  - PETR4.SA
+  - VALE3.SA
+  - ITUB4.SA
+
+br_fiis:
+  - MXRF11.SA
+  - KNRI11.SA
+  - HGLG11.SA
+
+us_stocks:
+  - AAPL
+  - MSFT
+  - GOOGL
+
+us_reits:
+  - O
+  - PLD
+  - AMT

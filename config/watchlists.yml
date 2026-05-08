@@ -1,0 +1,12 @@
+﻿# Watchlist inicial para teste real de download.
+br_equities:
+  - PETR4.SA
+
+br_fiis:
+  - MXRF11.SA
+
+us_stocks:
+  - AAPL
+
+us_reits:
+  - O
